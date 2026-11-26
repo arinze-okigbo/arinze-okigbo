@@ -10,10 +10,10 @@ NYU Computer Science, Class of 2028. GRC & Security Engineering Intern at Cyera 
 
 ## Projects
 
-- **Brier**: autonomous prediction-market forecasting and trading system, from research and forecasting through execution
-- **ARINZE.OS**: personal operating dashboard built with React, TypeScript, and Vercel KV
-- **Obi**: agentic macOS assistant built on computer-use tooling
-- **arinzeokigbo.com**: my personal site, motion-heavy and fed by my Substack and LinkedIn writing
+- **[nyc-live](https://github.com/arinze-okigbo/nyc-live)**: live NYC civic data as typed MCP tools for Claude: subway arrivals and alerts, DOT traffic cameras, Citi Bike, 311, and weather, plus a YOLO pedestrian and vehicle density pipeline writing to DuckDB and a live map dashboard
+- **[SkyView](https://github.com/arinze-okigbo/sky-view)**: browser-based 3D globe built with Cesium and Vite, layering live flight traffic, satellites, and weather feeds
+- **[arinzeokigbo.com](https://github.com/arinze-okigbo/.com)**: my personal site
+- **Splita**: commit-first group payments platform; product repo is private, site at https://www.splita.co
 
 ## Experience
 

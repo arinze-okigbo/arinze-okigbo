@@ -1,36 +1,29 @@
-# Hi, I’m Arinze Okigbo
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=arinze-okigbo&layout=compact)
-<br>
-Founder, builder, and computer science student working at the intersection of AI, security, software infrastructure, and fintech.
+# Hi, I'm Arinze Okigbo
 
-I’m currently the Co-Founder & CEO of **Splita**, where I’m building a better way to coordinate group payments by collecting everyone’s share upfront and paying the vendor in full. I also work on AI systems at **Snorkel AI** and authentication infrastructure at **Queralt Inc.**, with a focus on secure systems, developer tooling, and real-world product execution.
+NYU Computer Science, Class of 2028. GRC & Security Engineering Intern at Cyera in the Office of the CISO, Co-Founder & CEO of Splita, and R&D at Queralt Inc. working on FIDO2 and PKI authentication.
 
-## What I’m working on
-- Building **Splita**
-- Contributing to **AI system evaluation and reliability**
-- Working on **authentication infrastructure, PKI, and FIDO2**
-- Growing as a software engineer, founder, and product builder
+## What I build
 
-## Interests
-- Artificial Intelligence
-- Cybersecurity
-- Fintech
-- Developer Tools
-- Software Engineering
-- Entrepreneurship
+- AI agents and the guardrails around them: evaluation harnesses, deterministic policy checks, human-in-the-loop review
+- Identity and access infrastructure: FIDO2, WebAuthn, PKI, Microsoft Entra ID
+- Security engineering at scale: application visibility, vendor risk, audit automation
 
-## Current Focus
-- Shipping products that solve real problems
-- Deepening my understanding of AI and secure systems
-- Building technical and founder leverage early
+## Projects
+
+- **Brier**: autonomous prediction-market forecasting and trading system, from research and forecasting through execution
+- **ARINZE.OS**: personal operating dashboard built with React, TypeScript, and Vercel KV
+- **Obi**: agentic macOS assistant built on computer-use tooling
+- **arinzeokigbo.com**: my personal site, motion-heavy and fed by my Substack and LinkedIn writing
 
 ## Experience
-- **Co-Founder & CEO** — Splita  
-- **AI DevOps Contractor** — Snorkel AI  
-- **Software Engineering** — Queralt Inc.  
-- **CS Student** — Trinity College
 
-## Connect with me
-- LinkedIn: [https://www.linkedin.com/in/arinzeokigbo/]
-- Personal Website: [www.arinzeokigbo.com]
-- Splita Website: [www.splita.co]
+- GRC & Security Engineering Intern, Cyera (Aug 2026 to Present); Security Intern, Cyera (Summer 2026)
+- Cybersecurity Researcher & Software Development Intern, Queralt Inc.
+- Co-Founder & CEO, Splita Inc.
+- AI Expert Contributor, Snorkel AI
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/arinzeokigbo/
+- Website: https://www.arinzeokigbo.com
+- Splita: https://www.splita.co
